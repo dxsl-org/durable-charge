@@ -1,0 +1,17 @@
+[package]
+name = "durable-charge-journal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "README.md"
+description = "Crash-resilient no_std DCO1 journal and lifecycle authority gates over cellos-fs BlockDevice"
+keywords = ["no-std", "journal", "crash-safe", "filesystem", "ledger"]
+categories = ["no-std::no-alloc", "filesystem", "embedded"]
+
+[dependencies]
+durable-charge-codec = { version = "0.1.0", path = "../durable-charge-codec" }
+cellos-fs = "0.1.0"
+sha2 = { version = "0.10", default-features = false }
+ed25519-compact = { version = "2", default-features = false }

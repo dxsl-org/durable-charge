@@ -1,0 +1,15 @@
+[package]
+name = "durable-charge-codec"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+readme = "README.md"
+description = "Allocation-free no_std structural DCO1 candidate codec with SHA-256 and Ed25519 proof bindings"
+keywords = ["no-std", "codec", "journal", "ed25519", "ledger"]
+categories = ["no-std::no-alloc", "encoding", "cryptography"]
+
+[dependencies]
+sha2 = { version = "0.10", default-features = false }
+ed25519-compact = { version = "2", default-features = false }
